@@ -1,0 +1,21 @@
+{
+  "name": "Paisa — Personal Finance",
+  "short_name": "Paisa",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
+  "background_color": "#101a24",
+  "theme_color": "#15352a",
+  "description": "Private, offline-first personal spending tracker with multi-currency support.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
